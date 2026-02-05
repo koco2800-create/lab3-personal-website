@@ -1,0 +1,120 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap");
+
+
+:root {
+  --turquoise: #18b7b1;
+  --orange: #ff7a00;
+  --yellow: #ffd23f;
+
+  --dark: #1f2937;
+  --light: #f9fafb;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: var(--light);
+  color: var(--dark);
+}
+
+.navbar {
+  background-color: var(--turquoise) !important;
+}
+
+.navbar .navbar-brand {
+  color: var(--white) !important;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.navbar .nav-link {
+  color: var(--white) !important;
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+  color: var(--yellow) !important;
+}
+
+.navbar .nav-link.active {
+  color: var(--yellow) !important;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+h1, h2, h3, h4, h5 {
+  color: var(--dark);
+}
+
+h1 {
+  font-weight: 700;
+}
+
+.btn-primary {
+  background-color: var(--orange) !important;
+  border-color: var(--orange) !important;
+  font-weight: 700;
+}
+
+.btn-primary:hover {
+  background-color: var(--yellow) !important;
+  border-color: var(--yellow) !important;
+  color: var(--dark) !important;
+}
+
+a {
+  color: var(--orange);
+}
+
+a:hover {
+  color: var(--turquoise);
+}
+
+.card {
+  border: none;
+  border-radius: 14px;
+}
+
+
+.card::before {
+  content: "";
+  display: block;
+  height: 6px;
+  background: linear-gradient(90deg, var(--turquoise), var(--orange), var(--yellow));
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+}
+
+
+.card img {
+  border-radius: 10px;
+}
+
+
+.accordion-button {
+  font-weight: 700;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: rgba(24, 183, 177, 0.15); /* turquoise tint */
+  color: var(--dark);
+}
+
+
+.footer {
+  background-color: var(--turquoise) !important;
+  color: var(--white);
+}
+
+.footer a {
+  color: var(--yellow);
+  text-decoration: none;
+  font-weight: 700;
+  margin-left: 12px;
+}
+
+.footer a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
